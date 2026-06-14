@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log*
+.env
+*.log
+fix_name.js
+fix_names.js
+test_schema.js
+restore.js
+migrate-to-turso.js
+data.db
